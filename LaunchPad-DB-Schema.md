@@ -1,8 +1,7 @@
 # **Database Schema**
 
 
-![image](https://github.com/bthompson1223/LaunchPad/assets/114091741/f34aeeae-970e-4bb4-89b9-76db742918a4)
-
+![image](https://github.com/bthompson1223/LaunchPad/assets/114091741/25423d59-4345-43fc-9046-8fa844e39169)
 
 
 
