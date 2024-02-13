@@ -23,7 +23,7 @@
 | column name   | data type | details                        |
 |---------------|-----------|--------------------------------|
 | id            | integer   | not null, primary key          |
-| name          | string    | not null                       |
+| name          | string    | not null, unique               |
 | description   | string    | not null                       |
 | created_at    | datetime  | not null                       |
 | updated-at    | datetime  | not null                       |
@@ -36,7 +36,7 @@
 | title       | string    | not null              |
 | owner_id    | integer   | not null, foreign key |
 | subtitle    | string    | not null              |
-| category_id | integer   | not null, foreign key |
+| category_id | integer   | foreign key           |
 | location    | string    | not null              |
 | story       | text      | not null              |
 | risks       | text      | not null              |
