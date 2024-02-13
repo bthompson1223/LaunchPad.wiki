@@ -5,49 +5,78 @@
 | column name | data type | details                   |
 |-------------|-----------|---------------------------|
 | id          | integer   | not null, primary key     |
-| username    | string    | not null,                 |
-| username    | string    | not null,                 |
-| username    | string    | not null,                 |
-| email       | string    | not null, indexed, unique |
+| username    | string    | not null, unique                 |
+| first_name  | string    | not null,                 |
+| last_name   | string    | not null,                 |
+| email       | string    | not null, unique          |
 | created_at  | datetime  | not null                  |
 | updated-at  | datetime  | not null                  |
 
-## `fauxtweets`
-
-| column name | data type | details               |
-|-------------|-----------|-----------------------|
-| id          | integer   | not null, primary key |
-| content     | string    | not null              |
-| userId      | integer   | not null, foreign key |
-| created_at  | datetime  | not null              |
-| updated-at  | datetime  | not null              |
-
-* `userId` references `users` table
-
-## `fauxcomments`
-
-| column name   | data type | details               |
-|---------------|-----------|-----------------------|
-| id            | integer   | not null, primary key |
-| content       | string    | not null              |
-| userId        | integer   | not null, foreign key |
-| fauxCommentId | integer   | not null, foreign key |
-| created_at    | datetime  | not null              |
-| updated-at    | datetime  | not null              |
-
-* `userId` references `users` table
-* `fauxCommentId` references `fauxcomments` table
-
-## `fauxlikes`
+## `categories`
 
 | column name   | data type | details                        |
 |---------------|-----------|--------------------------------|
 | id            | integer   | not null, primary key          |
-| userId        | integer   | not null, indexed, foreign key |
-| fauxTweetId   | integer   | indexed, foreign key           |
-| fauxCommentId | integer   | indexed, foreign key           |
+| name          | string    | not null                       |
+| description   | string    | not null                       |
+| created_at    | datetime  | not null                       |
+| updated-at    | datetime  | not null                       |
 
-* `userId` references `users` table
-* `fauxTweetId` references `fauxtweets` table
-* `fauxCommentId` references `fauxcomments` table
+## `projects`
 
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| title       | string    | not null              |
+| owner_id    | integer   | not null, foreign key |
+| subtitle    | string    | not null              |
+| category_id | integer   | not null, foreign key |
+| location    | string    | not null              |
+| story       | text      | not null              |
+| risks       | text      | not null              |
+| cover_image | string    | not null              |
+| funding_goal| decimal   | not null              |
+| end_date    | date      |                       |
+| created_at  | datetime  | not null              |
+| updated-at  | datetime  | not null              |
+
+* `owner_id` references `users` table
+* `category_id` references `categories` table
+
+## `rewards`
+
+| column name   | data type | details               |
+|---------------|-----------|-----------------------|
+| id            | integer   | not null, primary key |
+| name          | string    | not null              |
+| description   | string    | not null              |
+| img_url       | string    | not null              |
+| amount        | decimal   | not null              |
+| est_del_date  | date      | not null              |
+| project_id    | integer   | not null, foreign key |
+| quantity      | integer   | not null              |
+| created_at    | datetime  | not null              |
+| updated-at    | datetime  | not null              |
+
+* `project_id` references `projects` table
+
+## `backed_projects`
+
+| column name   | data type | details                        |
+|---------------|-----------|--------------------------------|
+| user_id       | integer   | not null, primary key, foreign |
+| project_id    | integer   | not null, primary key, foreign |
+| created_at    | datetime  | not null                       |
+| updated-at    | datetime  | not null                       |
+
+* `user_id` references `users` table
+* `project_id` references `projects` table
+
+## `likes`
+
+| column name   | data type | details                        |
+|---------------|-----------|--------------------------------|
+| user_id       | integer   | not null, primary key, foreign |
+| project_id    | integer   | not null, primary key, foreign |
+| created_at    | datetime  | not null                       |
+| updated-at    | datetime  | not null                       |
