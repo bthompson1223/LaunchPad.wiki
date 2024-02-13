@@ -9,8 +9,8 @@ Returns a list of all the projects
   - URL: /api/projects
   - Body: None
 
-**BONUS GOAL**
-### Add Query Filters to Get All Projects
+
+### **!!!BONUS GOAL!!!** Add Query Filters to Get All Projects
 Return projects filtered by query parameters
 - Request
   - Method: GET 
@@ -31,29 +31,55 @@ Returns the details of one project
   - Body: None
 
 
-### POST /api/projects/new
-**AUTHENTICATION REQUIRED**
-Create a new project
+### Create a new project
+Creates and returns a new project
+- Requires: AUTHENTICATION
+- Request
+  - Method: POST
+  - URL: /api/projects
+  - Body: True
 
-### PUT /api/projects/<int:projectId>/edit
-**AUTHORIZATION REQUIRED**
-Edit an existing project
+### Edit an existing project
+Edits and returns an existing project
+- Requires: AUTHORIZATION
+- Request
+  - Method: PUT
+  - URL: /api/projects/<int:projectId>
 
-### DELETE /api/projects/<int:projectId>
-**AUTHORIZATION REQUIRED**
-Delete a project
+
+
+### Delete a project
+Deletes an existing project
+- Requires: AUTHORIZATION
+- Request
+  - Method: DELETE
+  - URL: /api/projects/<int:projectId>
+
 
 ## Categories
 **KICKSTARTER doesn't have this**
-### GET /api/categories 
-Returns a list of all of the categories
 
-### GET /api/categories/<str:categoryName>
+### Get all of the categories
+Returns a list of all of the categories
+- Request
+  - Method: GET
+  - URL: /api/categories 
+
+
+### Get all projects belonging to specified category
 Returns a list of all of the projects belonging to the category
+- Request
+  - Method: GET
+  - URL: /api/categories/<str:categoryName>
+
 
 ## Rewards
-### GET /api/<int:projectId>/rewards
+### Get all of a project's rewards
 Returns a list of the project's rewards
+- Request
+  - Method: GET
+  - URL: /api/<int:projectId>/rewards
+
 
 ### POST /api/projects/<int:projectId>/rewards/new
 **AUTHORIZATION REQUIRED**
