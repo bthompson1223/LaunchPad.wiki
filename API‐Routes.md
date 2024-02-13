@@ -57,7 +57,7 @@ Deletes an existing project
 
 
 ## Categories
-### **KICKSTARTER doesn't have this** Get all of the categories
+### **!!!KICKSTARTER doesn't have this!!!** Get all of the categories
 Returns a list of all of the categories
 - Request
   - Method: GET
