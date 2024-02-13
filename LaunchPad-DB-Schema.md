@@ -1,7 +1,8 @@
 # **Database Schema**
 
 
-![image](https://github.com/bthompson1223/LaunchPad/assets/114091741/765ac33e-4144-497d-af3e-01cb08c621fa)
+![image](https://github.com/bthompson1223/LaunchPad/assets/114091741/f34aeeae-970e-4bb4-89b9-76db742918a4)
+
 
 
 
@@ -72,11 +73,13 @@
 |---------------|-----------|--------------------------------|
 | user_id       | integer   | not null, primary key, foreign |
 | project_id    | integer   | not null, primary key, foreign |
+| reward_id     | integer   | not null, foreign key          |
 | created_at    | datetime  | not null                       |
 | updated-at    | datetime  | not null                       |
 
 * `user_id` references `users` table
 * `project_id` references `projects` table
+* `reward_id` references `rewards` table
 
 ## `likes`
 
