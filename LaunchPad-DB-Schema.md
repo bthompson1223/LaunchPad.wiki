@@ -1,5 +1,11 @@
 # **Database Schema**
 
+
+![image](https://github.com/bthompson1223/LaunchPad/assets/114091741/765ac33e-4144-497d-af3e-01cb08c621fa)
+
+
+
+
 ## `users`
 
 | column name | data type | details                   |
