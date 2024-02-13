@@ -57,9 +57,7 @@ Deletes an existing project
 
 
 ## Categories
-**KICKSTARTER doesn't have this**
-
-### Get all of the categories
+### **KICKSTARTER doesn't have this** Get all of the categories
 Returns a list of all of the categories
 - Request
   - Method: GET
@@ -80,52 +78,92 @@ Returns a list of the project's rewards
   - Method: GET
   - URL: /api/<int:projectId>/rewards
 
+### Create a new reward for a project
+Create and return new reward for a project
+- Requires: AUTHORIZATION 
+- Request
+  - Method: POST
+  - URL: /api/projects/<int:projectId>/rewards
 
-### POST /api/projects/<int:projectId>/rewards/new
-**AUTHORIZATION REQUIRED**
-Create a new reward for a project
 
-### PUT /api/projects/<int:projectId>/rewards/edit
-**AUTHORIZATION REQUIRED**
-Edit an existing reward
+### Edit an existing reward
+Edit and return an existing reward
+- Requires: AUTHORIZATION 
+- Request
+  - Method: PUT
+  - URL: /api/projects/<int:projectId>/rewards
 
-### DELETE /api/projects/<int:projectId/rewards>
-**AUTHORIZATION REQUIRED**
+
+### Delete a reward
 Delete a reward
+- Requires: AUTHORIZATION 
+- Request
+  - Method: DELETE
+  - URL: /api/projects/<int:projectId>/rewards
+
 
 ## Backing Projects
-### GET /api/projects/<int:projectId>/backers
+### Get all of project's backers
 Returns a list of the project's backers
+- Request
+  - Method: GET
+  - URL: /api/projects/<int:projectId>/backers
 
-**GET CONFIRMATION**
-### GET /api/projects/<int:projectId>/rewards/<int:rewardId>/backers
+
+### **!!!GET CONFIRMATION!!!** Get list of project's reward level's backers
 Returns a list of the project's reward level's backers
+- Request
+  - Method: GET
+  - URL: /api/projects/<int:projectId>/rewards/<int:rewardId>/backers
 
-### POST /api/projects/<int:projectId>/rewards/<int:rewardId>
-**AUTHENTICATION REQUIRED**
-User backs the project at rewardId level
 
-**BONUS GOAL**
-### PUT /api/projects/<int:projectId>/rewards/<int:rewardId>/edit
-**AUTHENTICATION REQUIRED**
+### Add the current user as a backer
+Add user as a backer of the project at rewardId level
+- Required: AUTHENTICATION
+- Request
+  - Method: POST
+  - URL: /api/projects/<int:projectId>/rewards/<int:rewardId>
+
+
+### **!!!BONUS GOAL!!!** Edit current user's backing level
 User edits backing the project at rewardId level
+- Required: AUTHORIZATION
+- Request
+  - Method: PUT
+  - URL: /api/projects/<int:projectId>/rewards/<int:rewardId>
 
-**BONUS GOAL**
-### DELETE /api/projects/<int:projectId/rewards>
-**AUTHENTICATION REQUIRED**
-Delete a reward
 
-**BONUS GOAL**
-## Likes
+### **!!!BONUS GOAL!!!** Delete the current user's backing
+Delete the current user's backing of this project
 
-### GET /api/users/<int:userId>/likes
-**AUTHORIZATION REQUIRED**
+- Required: AUTHORIZATION
+- Request
+  - Method: DELETE
+  - URL: /api/projects/<int:projectId>/rewards/<int:rewardId>
+
+
+
+## **!!!BONUS GOAL!!!** Likes
+
+### Get all of users's liked projects
 Returns a list of the user's likes
+- Required: AUTHORIZATION
+- Request
+  - Method: GET
+  - URL: /api/users/<int:userId>/likes
 
-### POST /api/projects/<int:projectId>/like
-**AUTHENTICATION REQUIRED**
+
+### Add project to current user's likes
 Like a project
+- Required: AUTHORIZATION
+- Request
+  - Method: POST
+  - URL: /api/projects/<int:projectId>/like
 
-### DELETE /api/projects/<int:projectId>/like
-**AUTHORIZATION REQUIRED**
+
+### Delete current user's like from a project
 Unlike a project
+- Required: AUTHORIZATION
+- Request
+  - Method: DELETE
+  - URL: /api/projects/<int:projectId>/like
