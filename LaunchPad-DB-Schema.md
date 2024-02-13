@@ -88,3 +88,6 @@
 | project_id    | integer   | not null, primary key, foreign |
 | created_at    | datetime  | not null                       |
 | updated-at    | datetime  | not null                       |
+
+* `user_id` references `users` table
+* `project_id` references `projects` table
