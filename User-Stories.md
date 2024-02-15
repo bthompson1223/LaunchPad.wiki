@@ -1,0 +1,82 @@
+# User Stories
+
+## Users
+
+### Sign Up
+
+* As an unregistered and unauthorized user, I want to be able to sign up for the website via a sign-up form.
+  * When I'm on the `/signup` page:
+    * I would like to be able to enter my email, username, and preferred password on a clearly laid out form.
+    * I would like the website to log me in upon successful completion of the sign-up form.
+      * So that I can seamlessly access the site's functionality
+  * When I enter invalid data on the sign-up form:
+    * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
+    * So that I can try again without needing to refill forms I entered valid data into.
+
+### Log in
+
+* As a registered and unauthorized user, I want to be able to log in to the website via a log-in form.
+  * When I'm on the `/login` page:
+    * I would like to be able to enter my email and password on a clearly laid out form.
+    * I would like the website to log me in upon successful completion of the lob-up form.
+      * So that I can seamlessly access the site's functionality
+  * When I enter invalid data on the log-up form:
+    * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
+      * So that I can try again without needing to refill forms I entered valid data into.
+
+### Demo User
+
+* As an unregistered and unauthorized user, I would like an easy to find and clear button on both the `/signup` and `/login` pages to allow me to visit the site as a guest without signing up or logging in.
+  * When I'm on either the `/signup` or `/login` pages:
+    * I can click on a Demo User button to log me in and allow me access as a normal user.
+      * So that I can test the site's features and functionality without needing to stop and enter credentials.
+
+### Log Out
+
+* As a logged in user, I want to log out via an easy to find log out button on the navigation bar.
+  * While on any page of the site:
+    * I can log out of my account and be redirected to the home page.
+      * So that I can easily log out to keep my information secure.
+
+## Projects
+
+### Creating Projects
+
+* As a logged in user on any page, I can create a project by clicking the "Start a Project" link on the left of the top nav bar, or in the user profile dropdown
+  * On /projects/new page, I should see a form with fields for my project's title, subtitle, category, location, story, risks, a file upload for a image, a funding goal, and an end date
+  * If there are errors, the form will give me error messages to let me know what needs to be addressed
+  * On submitting the form, I'll be redirected to the new project's details page
+
+### Viewing Projects
+
+* From the landing page as a logged in or not user, I want to be able to view all of the projects.
+  * When I'm on the /all page, I should see all of the projects
+  * When I'm on a catagory's page, I should see all of the projects that belong to that catagory
+
+* From all projects or the catagory's projects, I can click on a project to get get the details of that project
+  * When I'm on the /projects/:projectId page, I can view the details of the project as well as the associated rewards and comments
+  * As the project owner, I can see buttons to add, update, or delete rewards, and buttons to update or delete the project
+  * As a logged in user, I can leave a comment
+    * BONUS - As a logged in user who is not the owner, I can see buttons to like and unlike the project
+
+* As a logged in user, I should see a backed projects link in my user dropdown
+  * On the /projects/backed-projects page, I should see a list of all the projects that I have backed
+
+* As a logged in user, I should see a created projects link in my user dropdown
+  * On the /projects/created-projects page, I should see a list of all the projects that I have created
+
+### Updating Projects
+
+* As the owner of the project, I should see a button on the project's details page and on the /projects/created-projects page to update the project
+  * On the /projects/:projectId/edit page, I should a pre-filled form with fields for my project's title, subtitle, category, location, story, risks, a file upload for a image, a funding goal, and an end date
+  * If there are errors, the form will give me error messages to let me know what needs to be addressed
+  * On submitting the form, I'll be redirected to the edited project's details page
+
+### Deleting Projects
+
+* As the owner of the project, I should a button on the project's details page and on the /projects/created-projects page to delete the project
+  * When I click the delete project button, I will see a modal pop up asking me to confirm
+  * When I click delete, I should redirect back to the /projects/created-projects page
+  * When I click cancel, the model should close with no changes being made
+
+## 
