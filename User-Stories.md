@@ -79,4 +79,45 @@
   * When I click delete, I should redirect back to the /projects/created-projects page
   * When I click cancel, the model should close with no changes being made
 
-## 
+## Comments
+
+### Creating a Comment
+
+* As the logged in user, on the project detail's comments page, I should be able to click "Add Comment" and an add a text form comment modal will pop up
+  * When I click Confirm button, the modal will go away, and my new comment will be on the project's details page
+  * If there are errors in the comment form, they will be displayed when I try to submit the comment, the form data will persist, but not submit
+  * If I click outside of the modal, it will disapper with no changes made
+  * BONUS - Can only add comments if user is a backer of the project, or the project owner
+
+### Viewing Comments
+
+* As a user, logged in or not, I should be able to view the comments on a project's details page
+
+### Delete Comments
+
+* As the owner of the comment, I should be able to click a delete button and get a modal asking for confirmation
+  * When I click delete, the comment should be removed and no longer on the project detail's page
+  * When I click cancel, the model should close with no changes being made
+
+## Rewards
+
+### Create Rewards
+
+* As the project owner, on the project details rewards page, I should see a button to add rewards to that project
+  * On the /projects/:projectId/rewards/new page, I should see a form with name, description, a file upload for an image, amount, estimated delivery date, and quantity available fields. 
+  * If there are errors, the form will give me error messages to let me know what needs to be addressed
+  * On submitting the form, I'll be redirected to the new project's reward page, with new reward being displayed
+
+### Viewing Rewards
+
+* As any user, I should be able to view the project's rewards on the project rewards page
+
+### Updating Rewards
+
+* As the project owner, on the project details rewards page, I should see a button next to each reward to update that specific reward
+  * On the /projects/:projectId/rewards/:rewardId/edit page, I should see a prepopulated form with name, description, a file upload for an image, amount, estimated delivery date, and quantity available fields filled out with current values. 
+  * If there are errors, the form will give me error messages to let me know what needs to be addressed
+  * On submitting the form, I'll be redirected to the new project's reward page, with new reward being displayed
+
+### Delete Rewards
+
