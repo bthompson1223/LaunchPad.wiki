@@ -6,11 +6,11 @@
 - Users should be able to update a project.
 - Users should be able to delete a project.
 
-## Categories
-- Users should be able to view all categories on a project.
-- Users should be able to add categories to their projects.
-- Users should be able to update categories on their projects.
-- Users should be able to delete categories from their projects.
+## Comments
+- Users should be able to view all comments on a project.
+- Users should be able to add comments to the projects.
+- !!!BONUS!!! Users should be able to update categories on their projects.
+- Users should be able to delete their comments from projects.
 
 ## Rewards
 - Users should be able to view the rewards for backing a project.
