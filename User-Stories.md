@@ -57,7 +57,7 @@
   * When I'm on the /projects/:projectId page, I can view the details of the project as well as the associated rewards and comments
   * As the project owner, I can see buttons to add, update, or delete rewards, and buttons to update or delete the project
   * As a logged in user, I can leave a comment
-    * BONUS - As a logged in user who is not the owner, I can see buttons to like and unlike the project
+    * !!!BONUS!!! - As a logged in user who is not the owner, I can see buttons to like and unlike the project
 
 * As a logged in user, I should see a backed projects link in my user dropdown
   * On the /projects/backed-projects page, I should see a list of all the projects that I have backed
@@ -87,7 +87,7 @@
   * When I click Confirm button, the modal will go away, and my new comment will be on the project's details page
   * If there are errors in the comment form, they will be displayed when I try to submit the comment, the form data will persist, but not submit
   * If I click outside of the modal, it will disapper with no changes made
-  * BONUS - Can only add comments if user is a backer of the project, or the project owner
+  * !!!BONUS!!! - Can only add comments if user is a backer of the project, or the project owner
 
 ### Viewing Comments
 
@@ -121,3 +121,37 @@
 
 ### Delete Rewards
 
+* As the project owner, on the project details rewards page, I should see a button next to each reward to delete that specific reward
+  * When I click the delete button, a modal should pop up asking for confirmation
+  * When I click confirm, the reward should be removed and no longer on the project details reward's page
+  * When I click cancel, the model should close with no changes being made
+
+
+## Backing Projects
+
+### Viewing Backed Projects
+
+* As a logged in user, I should see a backed projects link in my user dropdown
+  * On the /projects/backed-projects page, I should see a list of all the projects that I have backed
+
+* As any user, I should see a count of the backers on that project detail's community tab and the project stats. I can also see the amount of backers for each individual reward level
+
+### Creating a Backing for a Project
+
+* As a logged in user, but not the owner, I should see a "Back This Project" button in the project stats, and the secondary sticky nav
+  * When clicking the "Back This Project" button, I should be navigated to /projects/:projectId/rewards
+  * From there I can pick the reward level I want to back the project at
+  * When I click the "Pledge" button, a modal will pop up, asking for confirmation
+    * When I confirm, this project will be added to my backed projects, and I will be redirected to the project
+    * When I cancel, the model should close with no changes being made
+
+### BONUS Updated a Backing for a Project
+* As a backer for a project, I should see a "Update My Pledge" buttton on a project's details page
+  * When I click "Update My Pledge", I should be navigated to the projects details rewards page
+    * When I click on the specific reward's "Pledge" button, a modal will pop up asking for confirmation to Update Pledge
+      * When I confirm, my backing level will be updated, and I will be redirected to the project
+      * When I cancel, the model should close with no changes being made
+
+### Delete a Backing for a Project
+
+* 
