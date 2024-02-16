@@ -15,7 +15,8 @@
 ## Rewards
 - Users should be able to view the rewards for backing a project.
 - Users should be able to add rewards to a project they created.
-- Users should be able to update/delete rewards from a project they created.
+- Users should be able to update
+- Users should be able to delete rewards from a project they created.
 
 ## Backing Projects
 - Users should be able to view the various backing levels.
