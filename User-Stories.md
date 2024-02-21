@@ -156,5 +156,5 @@
 
 * As a backer for a project, I should see a "Delete My Pledge" button on the /projects/backed-projects page for each project listed
   * When I click "Delete My Pledge", a modal will pop up asking for confirmation to Delete My Pledge
-    * When I confirm, my backing will be deleted, and I will be redirected to the project
+    * When I confirm, my backing will be deleted, and I will still on the backed projects page with the project gone
     * When I cancel, the model should close with no changes being made
