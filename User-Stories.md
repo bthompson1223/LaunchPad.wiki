@@ -134,7 +134,7 @@
 * As a logged in user, I should see a backed projects link in my user dropdown
   * On the /projects/backed-projects page, I should see a list of all the projects that I have backed
 
-* As any user, I should see a count of the backers on that project detail's community tab and the project stats. I can also see the amount of backers for each individual reward level
+* As any user, I should see a count of the backers on that project's details page
 
 ### Creating a Backing for a Project
 
