@@ -42,7 +42,7 @@
 
 ### Creating Projects
 
-* As a logged in user on any page, I can create a project by clicking the "Start a Project" link on the left of the top nav bar, or in the user profile dropdown
+* As a logged in user on any page, I can create a project by clicking the "Start a Project" link on the left of the top nav bar
   * On /projects/new page, I should see a form with fields for my project's title, subtitle, category, location, story, risks, a file upload for a image, a funding goal, and an end date
   * If there are errors, the form will give me error messages to let me know what needs to be addressed
   * On submitting the form, I'll be redirected to the new project's details page
@@ -51,11 +51,11 @@
 
 * From the landing page as a logged in or not user, I want to be able to view all of the projects.
   * When I'm on the /all page, I should see all of the projects
-  * When I'm on a catagory's page, I should see all of the projects that belong to that catagory
+  * When I'm on a category's page, I should see all of the projects that belong to that category
 
-* From all projects or the catagory's projects, I can click on a project to get get the details of that project
-  * When I'm on the /projects/:projectId page, I can view the details of the project as well as the associated rewards and comments
-  * As the project owner, I can see buttons to add, update, or delete rewards, and buttons to update or delete the project
+* From all projects or the category's projects, I can click on a project to get get the details of that project
+  * When I'm on the /projects/:projectId page, I can view the details of the project as well as the associated comments, and a link to view rewards (if project owner) or to back the project to view rewards if not the owner.
+  * As the project owner, I can see buttons to add or view rewards, and buttons to update or delete the project
   * As a logged in user, I can leave a comment
     * !!!BONUS!!! - As a logged in user who is not the owner, I can see buttons to like and unlike the project
 
@@ -83,10 +83,10 @@
 
 ### Creating a Comment
 
-* As the logged in user, on the project detail's comments page, I should be able to click "Add Comment" and an add a text form comment modal will pop up
-  * When I click Confirm button, the modal will go away, and my new comment will be on the project's details page
+* As the logged in user, on the project detail's comments page, I should be able to click "Add Comment" and an add a textarea will appear
+  * When I click Submit button, the textarea will be replaced with my new comment will be on the project's details page
   * If there are errors in the comment form, they will be displayed when I try to submit the comment, the form data will persist, but not submit
-  * If I click outside of the modal, it will disapper with no changes made
+  * If I click cancel, it will disappear with no changes made
   * !!!BONUS!!! - Can only add comments if user is a backer of the project, or the project owner
 
 ### Viewing Comments
@@ -111,6 +111,7 @@
 ### Viewing Rewards
 
 * As any user, I should be able to view the project's rewards on the project rewards page
+  * I can get there by clicking `Back This Project` if not the project owner, or `View Rewards` if I am the project owner 
 
 ### Updating Rewards
 
@@ -146,7 +147,7 @@
     * When I cancel, the model should close with no changes being made
 
 ### BONUS Updated a Backing for a Project
-* As a backer for a project, I should see a "Update My Pledge" buttton on a project's details page
+* As a backer for a project, I should see a "Update My Pledge" button on a project's details page
   * When I click "Update My Pledge", I should be navigated to the projects details rewards page
     * When I click on the specific reward's "Pledge" button, a modal will pop up asking for confirmation to Update Pledge
       * When I confirm, my backing level will be updated, and I will be redirected to the project
